@@ -3,6 +3,10 @@
 An owl whose head sweeps back and forth like a radar. When something comes inside
 2 feet (61 cm) it stops, locks on, and bobs its head faster the closer it gets.
 
+![The finished owl, with the ultrasonic sensor as its eyes](writeup/owl.png)
+
+*Photo sharpened with an AI enhancer.*
+
 ## Hardware
 
 | Part | Connection |
@@ -40,3 +44,8 @@ pio device monitor      # serial output at 9600 baud
 1. Upload with `SENSOR_TEST_ONLY` set to 1.
 2. With the target at a tape-measured distance, run `python3 tools/log_sensor.py <true_cm> <condition>`.
 3. `python3 tools/analyze_sensor.py` writes `sensor_table.csv` and `sensor_response.png`.
+
+## Credits
+
+The owl shell is based on "Cute Low Poly Owl" by Matthias L, licensed
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
